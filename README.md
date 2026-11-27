@@ -40,6 +40,22 @@ My work focused on:
 🔗 **[View SuperNova Engine →](https:///github.com/Jowy02/Motor-Grafico)**  
 🔗 **[View Lua Scripting Implementation →](https://github.com/bottzo/Motor2025/tree/Scripting(Grup_AJJ))**
 
+## 🥽 VR/MR — MyRealSpace
+
+MyRealSpace is an interior design simulator that lets you furnish a real room with virtual furniture and objects in mixed reality. 
+The user sees their own room, can choose any object they want from the catalog, and places it by pointing the controllers at the floor, wall, or any other surface; they can rotate or scale the object to make it fit the space.
+
+### Highlights
+- Blend virtual furniture with the user's real-world environment.
+- Place objects on floors, walls, and other detected surfaces.
+- Browse and select furniture and decorative objects.
+- Move, rotate, and scale objects using VR controllers.
+- Use controller-based interactions to furnish and customize the environment.
+
+**Focus:** `Mixed Reality` · `VR/MR Development` · `Spatial Interaction` · `Object Manipulation` · `3D UI`
+
+🔗 **[View the full project →](https://github.com/XXPabloS/MyRealSpace)**
+
 ## 🎮 3D Scenery — FNAF 1 Reimagined
 
 A 3D reimagining of the original **Five Nights at Freddy's** map,
