@@ -97,5 +97,6 @@ introducing mechanics and increasing the complexity of the puzzles.
 
 ## 🔭 Currently Working On
 
--  **VR/AR Project** — Developing a VR/AR experience, focusing on interactive systems and immersive gameplay.
+-  **VR/AR Project** — Developing a mixed reality app focused on knee rehabilitation that uses an interactive, gamified garden as a therapeutic play environment.
+-  **Multiplayer Race Game — Unity** — Developing a race game with online multiplayer gameplay mechanics based on UDP.
 -  **Inventory System — Unity** — Developing a modular inventory system inspired by the original *Resident Evil* games, focusing on grid-based item management, item interactions, and gameplay systems.
